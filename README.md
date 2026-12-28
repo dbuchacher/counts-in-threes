@@ -4,8 +4,9 @@ An old Chinese tree and an old Chinese wheel, drawn again in plain English. 19 p
 
 ![the first page](cover.jpg)
 
-**To read it,** download `index.html` and open it in a browser. It is one file and works offline. Turn the pages with the
-arrow keys, space, a click or a swipe.
+**Read it here: https://dbuchacher.github.io/counts-in-threes/**
+
+Turn the pages with the arrow keys, space, a click or a swipe. It is one file, `index.html`, and works offline too.
 
 ## What it is
 
